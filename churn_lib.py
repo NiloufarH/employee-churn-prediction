@@ -1,4 +1,4 @@
-"""Helper functions for the ISL 533 HW2 employee-churn notebook (main.ipynb).
+"""Helper functions for the employee-churn notebook (main.ipynb).
 
 Everything that is reused across notebook sections lives here: loading/cleaning,
 feature engineering, the model zoo, cross-validated evaluation, nested Bayesian
