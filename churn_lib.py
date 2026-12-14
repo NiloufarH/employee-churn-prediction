@@ -46,7 +46,7 @@ CITIES = list(CITY.values())
 
 
 def load_data(path: str = "employee_churn.csv") -> pd.DataFrame:
-    """Read the original Ninova file (semicolon separated, Latin-1) and translate labels to English."""
+    """Read the original file (semicolon separated, Latin-1) and translate labels to English."""
     df = pd.read_csv(path, sep=";", encoding="latin-1").rename(columns=COLUMNS)
     df["gender"] = df.gender.map(GENDER)
     df["marital"] = df.marital.map(MARITAL)
