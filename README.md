@@ -1,4 +1,4 @@
-# ISL 533 – HW2: Predicting Sales-Representative Churn
+# Predicting Sales-Representative Churn
 
 Classification models that predict which sales representatives of a retail chain will leave, built with Python and
 validated with **stratified 5-fold cross-validation** (nested for all tuned models). The data is `employee_churn.csv`:
